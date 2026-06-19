@@ -1,0 +1,5 @@
+/* Root styling - kept minimal as globals.css handles most */
+#root {
+  width: 100%;
+  min-height: 100vh;
+}

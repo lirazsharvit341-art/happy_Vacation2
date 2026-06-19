@@ -1,0 +1,23 @@
+.auth-page {
+  display: grid;
+  place-items: center;
+  padding-inline: var(--space-md);
+  background: var(--color-secondary);
+}
+
+.auth-card {
+  width: min(440px, 100%);
+  padding: var(--space-xl);
+  display: grid;
+  gap: var(--space-md);
+  text-align: center;
+}
+
+.auth-card .btn {
+  justify-content: center;
+}
+
+.auth-message {
+  color: var(--color-text-muted);
+  overflow-wrap: anywhere;
+}
